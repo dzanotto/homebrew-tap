@@ -4,6 +4,11 @@ class TeamsCli < Formula
 
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/dzanotto/homebrew-tap/releases/download/teams-cli-0.1.7"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "3f2a8805a09c43e31c731531eeea08b8beb23d7549a9935c0df580ad25e28972"
+  end
+
   if Hardware::CPU.arm?
     url "https://github.com/dzanotto/teams-cli/releases/download/v0.1.7/teams-cli-v0.1.7-macos-arm64.tar.gz"
     sha256 "a9833b401e18930e394b8989de9e209ade2d73c11ae19fec59f2877530b16c57"
