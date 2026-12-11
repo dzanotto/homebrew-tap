@@ -4,17 +4,12 @@ class TeamsCli < Formula
 
   license "MIT"
 
-  bottle do
-    root_url "https://github.com/dzanotto/homebrew-tap/releases/download/teams-cli-0.1.7"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "3f2a8805a09c43e31c731531eeea08b8beb23d7549a9935c0df580ad25e28972"
-  end
-
   if Hardware::CPU.arm?
-    url "https://github.com/dzanotto/teams-cli/releases/download/v0.1.7/teams-cli-v0.1.7-macos-arm64.tar.gz"
-    sha256 "a9833b401e18930e394b8989de9e209ade2d73c11ae19fec59f2877530b16c57"
+    url "https://github.com/dzanotto/teams-cli/releases/download/v0.1.8/teams-cli-v0.1.8-macos-arm64.tar.gz"
+    sha256 "b27ea360e795c18bc637f29d47a83e7d2819a5f02975e991a1f2e2c7d42cc105"
   else
-    url "https://github.com/dzanotto/teams-cli/releases/download/v0.1.7/teams-cli-v0.1.7-macos-x86_64.tar.gz"
-    sha256 "5acb2ff4c86ba01d6518d049f0db2e7b16ec10817a97c1c7311647203b13e74d"
+    url "https://github.com/dzanotto/teams-cli/releases/download/v0.1.8/teams-cli-v0.1.8-macos-x86_64.tar.gz"
+    sha256 "a2d79612aaad1465f1f4792e5ef86c44877c4e74b582c07dbf0d558a4c7bea1b"
   end
 
   depends_on macos: :ventura
